@@ -13,7 +13,7 @@ source:
   sha256: 2af663381d5f8846b05b05b375ec6f86f6d483990f4b902e95cf287ed86a8e77
 
 build:
-  number: 0
+  number: 1
   script:
     # PyPy has weird sysconfigdata name
     - if: "build_platform != target_platform and target_platform == \"linux-ppc64le\""
